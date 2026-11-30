@@ -60,7 +60,7 @@
   "about": {
     "eyebrow": "Our Values • Our Culture • Our Commitment",
     "title": "About {store}",
-    "lead": "All Spices • Dry Fruits • Healthy Foods. Pure Roots, Pure Trust, Pure Health.",
+    "lead": "All Spices • Dry Fruits • Healthy Foods. {store}, Pure Trust, Pure Health.",
     "founder": {
       "eyebrow": "Meet our founder",
       "name": "Sunder Singh Chauhan",
@@ -138,7 +138,7 @@
       "qrAlt": "QR code to order from {brand}",
       "whatsapp": "Chat on WhatsApp"
     },
-    "closing": "Pure Roots, Pure Trust, Pure Health."
+    "closing": "{store}, Pure Trust, Pure Health."
   },
   "contact": {
     "title": "Get in touch",

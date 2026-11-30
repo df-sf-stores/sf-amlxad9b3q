@@ -30,7 +30,7 @@ export const AboutPage = () => {
         <p className={styles.heroEyebrow}>{t('pages.about.eyebrow')}</p>
         <h1 className={styles.heroTitle}>{t('pages.about.title', { store: store.name })}</h1>
         <Ornament className={styles.heroOrnament} />
-        <p className={styles.heroLead}>{t('pages.about.lead')}</p>
+        <p className={styles.heroLead}>{t('pages.about.lead', { store: store.name })}</p>
       </section>
 
       <section className={styles.story}>
@@ -155,7 +155,7 @@ export const AboutPage = () => {
       </section>
 
       <section className={styles.closing}>
-        <p className={styles.closingText}>{t('pages.about.closing')}</p>
+        <p className={styles.closingText}>{t('pages.about.closing', { store: store.name })}</p>
       </section>
     </Layout>
   )
