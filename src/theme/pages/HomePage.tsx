@@ -123,7 +123,7 @@ export const HomePage = () => {
   const faqs = [
     { q: t('home.faq.one.q'), a: t('home.faq.one.a') },
     { q: t('home.faq.two.q'), a: t('home.faq.two.a') },
-    { q: t('home.faq.three.q'), a: t('home.faq.three.a') },
+    { q: t('home.faq.three.q'), a: t('home.faq.three.a', { store: store.name }) },
     { q: t('home.faq.four.q'), a: t('home.faq.four.a') },
     { q: t('home.faq.five.q'), a: t('home.faq.five.a') },
     { q: t('home.faq.six.q'), a: t('home.faq.six.a') },
@@ -199,7 +199,7 @@ export const HomePage = () => {
             <div className={styles.heroFrame}>
               {spotlight?.photo ? <Image image={spotlight.photo} alt={spotlight.photo.alt ?? spotlight.name} ratio={2 / 3} sizes="(min-width: 900px) 380px, 78vw" className={styles.heroImage} /> : <span className={cx(styles.heroImage, ui.shimmer)} />}
               {/* The merchant's hero picture from Storefront › Assets covers the product photo once its id is known. */}
-              <MerchantImage asset={t('home.hero.image')} alt={t('home.hero.imageAlt')} ratio={2 / 3} sizes="(min-width: 900px) 380px, 78vw" className={styles.heroAsset} />
+              <MerchantImage asset={t('home.hero.image')} alt={t('home.hero.imageAlt', { store: store.name })} ratio={2 / 3} sizes="(min-width: 900px) 380px, 78vw" className={styles.heroAsset} />
             </div>
             <div className={cx(styles.floatCard, styles.floatA)}>
               <span className={styles.floatIcon}>
@@ -413,7 +413,7 @@ export const HomePage = () => {
             <p className={cx(ui.hindi, styles.aboutHindi)} lang="hi">
               {t('home.story.hindi')}
             </p>
-            <p className={styles.aboutText}>{t('home.story.one')}</p>
+            <p className={styles.aboutText}>{t('home.story.one', { store: store.name })}</p>
             <p className={styles.aboutText}>{t('home.story.two')}</p>
             <div className={styles.stats}>
               {stats.map((s) => (
@@ -456,7 +456,7 @@ export const HomePage = () => {
           <Reveal className={cx(ui.head, ui.headCenter)}>
             <p className={ui.eyebrow}>{t('home.reviews.eyebrow')}</p>
             <h2 className={ui.title}>{t('home.reviews.title')}</h2>
-            <p className={ui.lead}>{t('home.reviews.lead')}</p>
+            <p className={ui.lead}>{t('home.reviews.lead', { store: store.name })}</p>
           </Reveal>
           <div className={styles.reviews}>
             {reviews.map((r) => (

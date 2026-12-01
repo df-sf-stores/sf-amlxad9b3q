@@ -98,7 +98,7 @@
       "add": "Add gift card to cart",
       "needed": "Add the recipient's name and email to add this gift card."
     },
-    "eyebrow": "PureRoot Natural Foods",
+    "eyebrow": "{store} Natural Foods",
     "pack": "Pack of {size}",
     "quantity": "Quantity",
     "less": "One fewer",

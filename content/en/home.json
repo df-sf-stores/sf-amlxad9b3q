@@ -16,7 +16,7 @@
     "cardTitle": "100% Natural",
     "cardBody": "No added colours",
     "image": "haldi-home",
-    "imageAlt": "PureRoot Haldi Powder in a home kitchen"
+    "imageAlt": "{store} Haldi Powder in a home kitchen"
   },
   "leadership": {
     "eyebrow": "Owner’s Principles",
@@ -129,7 +129,7 @@
     "title": "Rooted in Jaipur.",
     "titleEm": "Pure at heart.",
     "hindi": "प्रकृति की शुद्धता आपके परिवार के लिए",
-    "one": "PureRoot Natural Foods was started with a simple belief: the food your family eats every day should be exactly what it says on the pack. Our spices are carefully sourced, naturally processed and packed to preserve their purity, flavour and goodness.",
+    "one": "{store} Natural Foods was started with a simple belief: the food your family eats every day should be exactly what it says on the pack. Our spices are carefully sourced, naturally processed and packed to preserve their purity, flavour and goodness.",
     "two": "From everyday masalas to premium dry fruits, every product is FSSAI licensed, free from added colours and preservatives, and packed with care in Jaipur, Rajasthan.",
     "stats": {
       "one": {
@@ -167,7 +167,7 @@
   "reviews": {
     "eyebrow": "Customer Love",
     "title": "Families who taste the difference.",
-    "lead": "What our customers say about PureRoot spices and dry fruits.",
+    "lead": "What our customers say about {store} spices and dry fruits.",
     "one": {
       "name": "Priya Sharma",
       "place": "Jaipur, Rajasthan",
@@ -233,7 +233,7 @@
     },
     "three": {
       "q": "Are you FSSAI certified?",
-      "a": "Yes. PureRoot Natural Foods is FSSAI licensed — Licence No. 22226083000608."
+      "a": "Yes. {store} Natural Foods is FSSAI licensed — Licence No. 22226083000608."
     },
     "four": {
       "q": "Do you deliver to my area?",
