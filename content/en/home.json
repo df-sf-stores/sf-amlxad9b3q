@@ -18,6 +18,12 @@
     "image": "haldi-home",
     "imageAlt": "PureRoot Haldi Powder in a home kitchen"
   },
+  "leadership": {
+    "eyebrow": "Owner’s Principles",
+    "title": "{store}, Pure Trust,",
+    "titleEm": "Pure Health.",
+    "lead": "The ten values that guide every product we make and every family we serve."
+  },
   "trust": {
     "label": "Our promises",
     "one": {

@@ -2,6 +2,7 @@ import { Image, Link, MerchantImage, Price, StoreLogo, useCollections, useListin
 import { cx } from '../components/cx'
 import { Icon, WhatsAppIcon, type IconName } from '../components/Icons'
 import { BannerSlider } from '../components/interactive/BannerSlider'
+import { PrinciplesGrid } from '../components/interactive/PrinciplesGrid'
 import { QuickView } from '../components/interactive/Lightbox'
 import { ProductTabs } from '../components/interactive/ProductTabs'
 import { Reveal } from '../components/interactive/Reveal'
@@ -9,6 +10,7 @@ import { addressLine, dialable, Layout } from '../components/Layout'
 import { splitName } from '../components/ProductCard'
 import { slugOf } from '../components/slugOf'
 import styles from '../styles/home.module.css'
+import leadership from '../styles/leadership.module.css'
 import ui from '../styles/ui.module.css'
 
 const initials = (name: string) =>
@@ -239,6 +241,28 @@ export const HomePage = () => {
             </li>
           ))}
         </ul>
+      </section>
+
+      {/* Founder & values */}
+      <section className={leadership.section}>
+        <div className={ui.container}>
+          <Reveal className={leadership.headCard}>
+            <span className={leadership.headLeafA} aria-hidden="true" />
+            <span className={leadership.headLeafB} aria-hidden="true" />
+            <p className={leadership.headPill}>
+              <Icon name="leaf" className={leadership.headPillIcon} />
+              {t('home.leadership.eyebrow')}
+            </p>
+            <h2 className={leadership.headTitle}>
+              {t('home.leadership.title', { store: store.name })} <em>{t('home.leadership.titleEm')}</em>
+            </h2>
+            <span className={leadership.headRule} aria-hidden="true">
+              <span />
+            </span>
+            <p className={leadership.lead}>{t('home.leadership.lead')}</p>
+          </Reveal>
+          <PrinciplesGrid />
+        </div>
       </section>
 
       {/* Products */}

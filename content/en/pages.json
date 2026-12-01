@@ -141,11 +141,55 @@
     "closing": "{store}, Pure Trust, Pure Health."
   },
   "contact": {
+    "eyebrow": "We are here to help",
     "title": "Get in touch",
-    "lead": "Questions about an order or anything else? Write to us and we will reply.",
+    "lead": "Place an order, ask about a product or partner with us. Write to us, call, or simply scan and order on WhatsApp.",
+    "chat": "Chat on WhatsApp",
+    "call": "Call us",
+    "cardsLabel": "Ways to reach us",
     "email": "Email",
     "phone": "Phone",
-    "visit": "Visit"
+    "visit": "Visit",
+    "scan": {
+      "one": "Open your phone camera",
+      "two": "Point it at the code",
+      "three": "Send your order on WhatsApp"
+    },
+    "form": {
+      "eyebrow": "Enquiry form",
+      "title": "Send us an enquiry",
+      "lead": "Choose what it is about and we will ask only what we need.",
+      "topicLegend": "What can we help you with?",
+      "topics": {
+        "order": "Place an order",
+        "bulk": "Bulk / wholesale",
+        "product": "Product question",
+        "help": "Help with an order",
+        "partner": "Dealership",
+        "feedback": "Feedback"
+      },
+      "fields": {
+        "name": "Your name",
+        "phone": "Mobile number",
+        "email": "Email",
+        "items": "Products and quantity",
+        "business": "Business name",
+        "city": "City",
+        "product": "Which product?",
+        "orderNo": "Order number",
+        "message": "Message"
+      },
+      "optional": "(optional)",
+      "required": "Please fill this in.",
+      "phoneInvalid": "Enter a valid mobile number.",
+      "emailInvalid": "Enter a valid email address.",
+      "fix": "Please complete the highlighted fields.",
+      "send": "Send",
+      "note": "Your enquiry opens in WhatsApp, ready to send to our team.",
+      "greeting": "Hello {store}! New enquiry: {topic}",
+      "line": "{label}: {value}",
+      "whatsappUrl": "https://wa.me/{phone}?text={text}"
+    }
   },
   "content": {
     "loading": "Loading the page",

@@ -1,0 +1,362 @@
+/* The home page's owner's principles: a heading card above a 5 x 2 grid of principle cards with a moving spotlight. */
+
+.section {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(56px, 8vw, 104px);
+  background:
+    radial-gradient(40% 55% at 100% 0%, rgb(200 144 15 / 14%), transparent 70%),
+    radial-gradient(40% 55% at 0% 100%, rgb(92 184 46 / 12%), transparent 70%),
+    linear-gradient(180deg, var(--bg-soft), var(--bg));
+}
+
+/* ---------- Heading card ---------- */
+.headCard {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: clamp(20px, 3vw, 32px);
+  padding: clamp(32px, 5vw, 52px) clamp(20px, 5vw, 56px);
+  border: 1px solid rgb(200 144 15 / 28%);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(60% 120% at 50% 0%, rgb(244 227 181 / 55%), transparent 70%),
+    var(--surface);
+  box-shadow: var(--shadow), inset 0 0 0 6px rgb(255 255 255 / 70%), inset 0 0 0 7px rgb(200 144 15 / 16%);
+  isolation: isolate;
+  text-align: center;
+}
+
+/* A thin gold band along the card's top edge. */
+.headCard::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--forest), var(--gold), var(--forest));
+  content: '';
+}
+
+.headLeafA,
+.headLeafB {
+  position: absolute;
+  z-index: -1;
+  width: 180px;
+  height: 180px;
+  border-radius: 0 100%;
+  background: linear-gradient(135deg, rgb(92 184 46 / 16%), rgb(92 184 46 / 0%));
+  pointer-events: none;
+}
+
+.headLeafA {
+  top: -70px;
+  left: -50px;
+  transform: rotate(-15deg);
+}
+
+.headLeafB {
+  right: -50px;
+  bottom: -70px;
+  transform: rotate(165deg);
+}
+
+.headPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 7px 16px;
+  border: 1px solid rgb(200 144 15 / 35%);
+  border-radius: 999px;
+  background: var(--forest);
+  color: var(--gold-soft);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.headPillIcon {
+  width: 15px;
+  height: 15px;
+}
+
+.headTitle {
+  margin: 0;
+  color: var(--forest);
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 4vw, 3.1rem);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+
+.headTitle em {
+  color: var(--gold-em);
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* A gold line with a diamond at its middle. */
+.headRule {
+  position: relative;
+  display: block;
+  width: 160px;
+  height: 2px;
+  margin: 20px auto 0;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.headRule span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background: var(--gold);
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.lead {
+  max-width: 620px;
+  margin: 16px auto 0;
+  text-wrap: balance;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+/* ---------- Principle cards ---------- */
+.grid {
+  display: grid;
+  gap: clamp(14px, 1.6vw, 20px);
+  margin: 0;
+  padding: 0;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  list-style: none;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 26px 22px 24px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  color: var(--forest);
+  isolation: isolate;
+  transition-duration: 0.45s;
+  transition-property: transform, box-shadow, border-color, color;
+  transition-timing-function: var(--ease);
+}
+
+/* The forest face, faded in over the white one when the card has the spotlight. */
+.card::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(80% 60% at 100% 0%, rgb(200 144 15 / 32%), transparent 70%),
+    radial-gradient(70% 60% at 0% 100%, rgb(92 184 46 / 24%), transparent 70%),
+    linear-gradient(150deg, #0e3b23, #155232 60%, #0a2c1a);
+  content: '';
+  opacity: 0;
+  transition-duration: 0.45s;
+  transition-property: opacity;
+  transition-timing-function: var(--ease);
+}
+
+/* A soft leaf in the corner. */
+.card::after {
+  position: absolute;
+  z-index: -1;
+  right: -50px;
+  bottom: -60px;
+  width: 140px;
+  height: 140px;
+  border-radius: 0 100%;
+  background: linear-gradient(135deg, rgb(92 184 46 / 14%), rgb(92 184 46 / 0%));
+  content: '';
+  transform: rotate(160deg);
+}
+
+.cardOn {
+  border-color: rgb(200 144 15 / 55%);
+  box-shadow: var(--shadow-lg), 0 0 0 1px rgb(200 144 15 / 30%);
+  color: #fff;
+  transform: translateY(-8px);
+}
+
+.cardOn::before {
+  opacity: 1;
+}
+
+.cardNo {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  color: rgb(200 144 15 / 28%);
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  transition: color 0.45s;
+}
+
+.cardOn .cardNo {
+  color: rgb(244 227 181 / 30%);
+}
+
+.medal {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: var(--bg-soft);
+  box-shadow: 0 0 0 6px rgb(200 144 15 / 8%);
+  color: var(--forest);
+  transition-duration: 0.45s;
+  transition-property: transform, box-shadow, background-color;
+  transition-timing-function: var(--ease);
+}
+
+.cardOn .medal {
+  background: var(--gold-soft);
+  box-shadow:
+    0 0 0 6px rgb(244 227 181 / 14%),
+    0 14px 30px -10px rgb(200 144 15 / 70%);
+  transform: scale(1.06) rotate(-6deg);
+}
+
+.medalIcon {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentcolor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.cardTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.rule {
+  display: block;
+  width: 40px;
+  height: 2.5px;
+  margin: 14px 0;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--gold), rgb(200 144 15 / 0%));
+  transform-origin: left center;
+  transition-duration: 0.45s;
+  transition-property: transform;
+  transition-timing-function: var(--ease);
+}
+
+.cardOn .rule {
+  transform: scaleX(1.8);
+}
+
+.cardBody {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  transition: color 0.45s;
+}
+
+.cardOn .cardBody {
+  color: rgb(255 255 255 / 84%);
+}
+
+/* The spotlight's timer: a gold line filling along the card's foot. */
+.timer {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-soft));
+  animation: run 3.5s linear forwards;
+  transform-origin: left center;
+}
+
+@keyframes run {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* ---------- Narrower screens ---------- */
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card {
+    padding: 20px 16px 18px;
+  }
+
+  .cardNo {
+    font-size: 2rem;
+  }
+
+  .medal {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 16px;
+  }
+
+  .medalIcon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .cardTitle {
+    font-size: 1.05rem;
+  }
+
+  .cardBody {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .medal,
+  .rule {
+    transition: none;
+  }
+
+  .cardOn,
+  .cardOn .medal {
+    transform: none;
+  }
+}
