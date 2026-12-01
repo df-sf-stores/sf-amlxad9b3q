@@ -1083,7 +1083,41 @@
   }
 
   .footerGrid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr);
+  }
+
+  /* Tablets: the brand takes the top row, its tagline, licence and social links side by side. */
+  .footerBrand {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+    grid-column: 1 / -1;
+    padding-bottom: clamp(24px, 3vw, 32px);
+    border-bottom: 1px solid var(--footer-line);
+  }
+
+  .footerBrand .brand {
+    margin-right: 8px;
+  }
+
+  .footerBrand p,
+  .footerLogo,
+  .social {
+    margin: 0;
+  }
+
+  .footerLogo {
+    width: 120px;
+  }
+
+  .social {
+    margin-left: auto;
+  }
+
+  /* An address or email breaks at its spaces, not mid-word, when the column has room. */
+  .footerContact .footerLine {
+    overflow-wrap: break-word;
   }
 }
 
@@ -1234,7 +1268,26 @@
     grid-template-columns: 1fr 1fr;
   }
 
-  .footerBrand,
+  .footerBrand {
+    display: block;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .footerBrand p {
+    margin-bottom: 18px;
+  }
+
+  .footerLogo {
+    width: 150px;
+    margin-bottom: 18px;
+  }
+
+  .social {
+    margin-top: 18px;
+    margin-left: 0;
+  }
+
   .footerContact {
     grid-column: 1 / -1;
   }
@@ -1244,17 +1297,70 @@
     justify-content: center;
     text-align: center;
   }
+
+  .payments {
+    justify-content: center;
+  }
+}
+
+/* Touch screens: footer links get a finger-sized row instead of a 25px line. */
+@media (pointer: coarse), (max-width: 720px) {
+  .footerCol {
+    gap: 0;
+  }
+
+  .footerHeading {
+    margin-bottom: 8px;
+  }
+
+  .footerLink {
+    display: flex;
+    min-height: 40px;
+    align-items: center;
+  }
+
+  .footerLine {
+    min-height: 40px;
+    align-items: center;
+  }
+
+  .footerLine .ic {
+    margin-top: 0;
+  }
 }
 
 @media (max-width: 560px) {
 
 
-  .actions {
-    gap: 8px;
+  .shell {
+    --header-h: 64px;
   }
 
-  .searchAction {
-    display: none;
+  .headerInner {
+    gap: 12px;
+  }
+
+  .actions {
+    gap: 6px;
+  }
+
+  .action,
+  .burger {
+    width: 42px;
+    height: 42px;
+  }
+
+  .logo {
+    max-width: 150px;
+  }
+
+  .announce {
+    height: 32px;
+    font-size: 0.74rem;
+  }
+
+  .announceItem {
+    padding-inline: 20px;
   }
 
   .footerGrid {
@@ -1289,8 +1395,43 @@
 
 }
 
+/* The smallest phones (320–380px): slimmer gutters and buttons so logo and all actions fit on one row. */
 @media (max-width: 380px) {
+  .shell {
+    --gutter: 12px;
+  }
 
+  .headerInner {
+    gap: 8px;
+  }
+
+  .actions {
+    gap: 4px;
+  }
+
+  .action,
+  .burger {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+  }
+
+  .action .ic {
+    width: 19px;
+    height: 19px;
+  }
+
+  .logo {
+    max-width: 120px;
+  }
+
+  .footerGrid {
+    gap: 28px 14px;
+  }
+
+  .nav {
+    width: 100vw;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
