@@ -1,5 +1,5 @@
 import { Link, useCollections, useStorefront, type Listing } from '@dripfunnel/storefront-core/theme'
-import { filterable, FilterPanel, ListingBar, LoadMore, priced } from './interactive/Filters'
+import { filterable, FilterPanel, ListingBar, MoreOnScroll, priced } from './interactive/Filters'
 import { Retry } from './interactive/Retry'
 import { Notice } from './Notice'
 import { GridPlaceholder, ProductGrid } from './ProductCard'
@@ -41,7 +41,7 @@ export const ListingResults = ({ listing, here = null }: { listing: Listing; her
           )
         ) : null}
         {listing.status === 'ready' ? <ProductGrid products={listing.items} /> : null}
-        <LoadMore listing={listing} />
+        <MoreOnScroll listing={listing} />
       </div>
     </div>
   )
