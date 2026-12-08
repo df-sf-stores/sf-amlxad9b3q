@@ -30,7 +30,7 @@ export const Layout = ({ children }: { children: ReactNode }) => {
         { id: 'contact', label: t('common.nav.contact'), href: '/contact/', children: [] },
       ]
   const place = addressLine(store.address)
-  const announcements = [t('common.announce.one'), t('common.announce.two'), t('common.announce.three'), t('common.announce.four')]
+  const announcements = [t('common.announce.one'), t('common.announce.two'), t('common.announce.three'), t('common.announce.four'), t('common.announce.five')]
   return (
     <div className={styles.shell} id="top">
       {mode === 'live' ? null : <PreviewBanner t={t} className={styles.preview} />}

@@ -10,7 +10,7 @@
     "shop": "Shop now",
     "veg": "Vegetarian",
     "deliveryLead": "FREE delivery",
-    "deliveryDate": "Tue, 1 Dec"
+    "deliveryDate": "Wed, 16 Dec"
   },
   "lightbox": {
     "open": "View a larger picture of {name}",
@@ -99,7 +99,7 @@
       "add": "Add gift card to cart",
       "needed": "Add the recipient's name and email to add this gift card."
     },
-    "eyebrow": "{store} Natural Foods",
+    "eyebrow": "{store}",
     "pack": "Pack of {size}",
     "quantity": "Quantity",
     "less": "One fewer",

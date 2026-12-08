@@ -7,6 +7,7 @@ import { QuickView } from '../components/interactive/Lightbox'
 import { ProductTabs } from '../components/interactive/ProductTabs'
 import { Reveal } from '../components/interactive/Reveal'
 import { addressLine, dialable, Layout } from '../components/Layout'
+import { Ornament } from '../components/Ornament'
 import { splitName } from '../components/ProductCard'
 import { slugOf } from '../components/slugOf'
 import styles from '../styles/home.module.css'
@@ -251,10 +252,12 @@ export const HomePage = () => {
             <span className={leadership.headLeafB} aria-hidden="true" />
             <p className={leadership.headPill}>
               <Icon name="leaf" className={leadership.headPillIcon} />
-              {t('home.leadership.eyebrow')}
+              {t('home.leadership.eyebrow', { store: store.name.split(' ')[0] ?? store.name })}
             </p>
             <h2 className={leadership.headTitle}>
-              {t('home.leadership.title', { store: store.name })} <em>{t('home.leadership.titleEm')}</em>
+              {t('home.leadership.title', { store: store.name })}
+              <br />
+              {t('home.leadership.titleLine')} <em>{t('home.leadership.titleEm')}</em>
             </h2>
             <span className={leadership.headRule} aria-hidden="true">
               <span />
@@ -263,6 +266,12 @@ export const HomePage = () => {
           </Reveal>
           <PrinciplesGrid />
         </div>
+      </section>
+
+      {/* The owner's line, as on the About page */}
+      <section className={styles.mantraBand}>
+        <Ornament className={styles.mantraOrnament} />
+        <p className={styles.mantraLine}>{t('pages.about.mantra.line')}</p>
       </section>
 
       {/* Products */}
@@ -423,9 +432,6 @@ export const HomePage = () => {
                 </div>
               ))}
             </div>
-            <p className={styles.aboutBy}>
-              {t('home.story.by')} <strong>{t('home.story.maker')}</strong>
-            </p>
           </Reveal>
         </div>
       </section>

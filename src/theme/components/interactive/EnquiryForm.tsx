@@ -152,7 +152,6 @@ export const EnquiryForm = () => {
             {t('pages.contact.form.send')}
           </button>
         )}
-        <p className={styles.fine}>{t('pages.contact.form.note')}</p>
       </div>
       {tried && !ready ? (
         <p className={styles.alert} role="alert">

@@ -63,10 +63,10 @@
     "lead": "All Spices • Dry Fruits • Healthy Foods. {store}, Pure Trust, Pure Health.",
     "founder": {
       "eyebrow": "Meet our founder",
-      "name": "Sunder Singh Chauhan",
+      "name": "Sunder Singh",
       "role": "Founder & Managing Director, {brand}",
-      "imageAlt": "Sunder Singh Chauhan, Founder and Managing Director of {brand}",
-      "commitmentTitle": "Leadership Commitment",
+      "imageAlt": "Sunder Singh, Founder and Managing Director of {brand}",
+      "commitmentTitle": "Founder’s Commitment",
       "commitment": "We believe leadership is not about giving orders; it is about setting standards, taking responsibility and inspiring people. At {brand}, we commit to putting customers, quality and integrity before everything else.",
       "promiseTitle": "Our Commitment",
       "promise": "To deliver pure, natural and healthy food products to every family with honesty and care."
@@ -82,8 +82,7 @@
       }
     },
     "principles": {
-      "eyebrow": "Owner’s Principles",
-      "title": "10 Leadership Principles",
+      "title": "{store}’s Principles",
       "body": "The values that guide every product we make and every family we serve.",
       "quality": {
         "title": "Quality First",
@@ -133,7 +132,7 @@
       "line": "Purity in Products. Honesty in Business. Trust in Every Home."
     },
     "visit": {
-      "title": "Scan to Order",
+      "title": "Shop All",
       "lead": "Natural • Premium • Pure",
       "qrAlt": "QR code to order from {brand}",
       "whatsapp": "Chat on WhatsApp"
@@ -152,8 +151,7 @@
     "visit": "Visit",
     "scan": {
       "one": "Open your phone camera",
-      "two": "Point it at the code",
-      "three": "Send your order on WhatsApp"
+      "two": "Point it at the code"
     },
     "form": {
       "eyebrow": "Enquiry form",
@@ -185,7 +183,6 @@
       "emailInvalid": "Enter a valid email address.",
       "fix": "Please complete the highlighted fields.",
       "send": "Send",
-      "note": "Your enquiry opens in WhatsApp, ready to send to our team.",
       "greeting": "Hello {store}! New enquiry: {topic}",
       "line": "{label}: {value}",
       "whatsappUrl": "https://wa.me/{phone}?text={text}"

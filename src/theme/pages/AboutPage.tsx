@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { Link, ThemeImage, useStorefront } from '@dripfunnel/storefront-core/theme'
-import { Layout } from '../components/Layout'
+import { dialable, Layout } from '../components/Layout'
+import { Icon, WhatsAppIcon } from '../components/Icons'
 import { Ornament } from '../components/Ornament'
 import { usePrinciples } from '../components/principles'
 import styles from '../styles/about.module.css'
@@ -71,8 +72,7 @@ export const AboutPage = () => {
 
       <section className={styles.promise}>
         <div className={styles.promiseHead}>
-          <p className={styles.eyebrow}>{t('pages.about.principles.eyebrow')}</p>
-          <h2 className={styles.heading}>{t('pages.about.principles.title')}</h2>
+          <h2 className={styles.heading}>{t('pages.about.principles.title', { store: store.name.split(' ')[0] ?? store.name })}</h2>
           <p className={styles.body}>{t('pages.about.principles.body')}</p>
         </div>
         <ol className={styles.principles}>
@@ -103,20 +103,46 @@ export const AboutPage = () => {
           <div className={styles.visitPanel}>
             <h2 className={styles.visitTitle}>{t('pages.about.visit.title')}</h2>
             <div className={styles.qr}>
-              <ThemeImage src="scan-to-order.png" alt={t('pages.about.visit.qrAlt', { brand })} ratio={1} sizes="240px" className={styles.qrImage} />
+              <ThemeImage src="pureroot-qr.jpeg" alt={t('pages.about.visit.qrAlt', { brand })} ratio={1} sizes="240px" className={styles.qrImage} />
             </div>
             <p className={styles.visitLead}>{t('pages.about.visit.lead')}</p>
           </div>
           {details ? (
             <div className={styles.visitDetails}>
               <p className={styles.visitName}>{store.name}</p>
-              {address ? <p className={styles.visitAddress}>{address}</p> : null}
               <ul className={styles.contacts}>
-                {store.contactPhone ? <li className={styles.contact}>{store.contactPhone}</li> : null}
-                {store.contactEmail ? <li className={styles.contact}>{store.contactEmail}</li> : null}
+                {address ? (
+                  <li className={styles.contact}>
+                    <span className={styles.contactIcon} aria-hidden="true">
+                      <Icon name="pin" />
+                    </span>
+                    <span className={styles.contactAddress}>{address}</span>
+                  </li>
+                ) : null}
+                {store.contactPhone ? (
+                  <li className={styles.contact}>
+                    <span className={styles.contactIcon} aria-hidden="true">
+                      <Icon name="phone" />
+                    </span>
+                    <Link href={t('common.links.tel', { phone: dialable(store.contactPhone) })} className={styles.contactLink}>
+                      {store.contactPhone}
+                    </Link>
+                  </li>
+                ) : null}
+                {store.contactEmail ? (
+                  <li className={styles.contact}>
+                    <span className={styles.contactIcon} aria-hidden="true">
+                      <Icon name="mail" />
+                    </span>
+                    <Link href={t('common.links.mail', { email: store.contactEmail })} className={styles.contactLink}>
+                      {store.contactEmail}
+                    </Link>
+                  </li>
+                ) : null}
               </ul>
               {whatsapp ? (
                 <Link href={whatsapp.url} className={styles.visitButton}>
+                  <WhatsAppIcon className={styles.visitButtonIcon} />
                   {t('pages.about.visit.whatsapp')}
                 </Link>
               ) : null}

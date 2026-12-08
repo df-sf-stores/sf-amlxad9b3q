@@ -72,7 +72,7 @@ export const ContactPage = () => {
           <div className={styles.qrFrame}>
             <span className={styles.corner} aria-hidden="true" />
             <div className={styles.qr}>
-              <ThemeImage src="scan-to-order.png" alt={t('pages.about.visit.qrAlt', { brand: store.name })} ratio={1} sizes="240px" className={styles.qrImage} />
+              <ThemeImage src="pureroot-qr.jpeg" alt={t('pages.about.visit.qrAlt', { brand: store.name })} ratio={1} sizes="240px" className={styles.qrImage} />
             </div>
           </div>
           <ol className={styles.steps}>
@@ -83,10 +83,6 @@ export const ContactPage = () => {
             <li className={styles.step}>
               <span className={styles.stepNo} aria-hidden="true"><Icon name="expand" /></span>
               {t('pages.contact.scan.two')}
-            </li>
-            <li className={styles.step}>
-              <span className={styles.stepNo} aria-hidden="true"><WhatsAppIcon /></span>
-              {t('pages.contact.scan.three')}
             </li>
           </ol>
           <Link href={whatsapp} className={styles.scanButton}>

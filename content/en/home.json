@@ -19,8 +19,9 @@
     "imageAlt": "{store} Haldi Powder in a home kitchen"
   },
   "leadership": {
-    "eyebrow": "Owner’s Principles",
-    "title": "{store}, Pure Trust,",
+    "eyebrow": "{store}’s Principles",
+    "title": "{store}",
+    "titleLine": "Pure Trust,",
     "titleEm": "Pure Health.",
     "lead": "The ten values that guide every product we make and every family we serve."
   },
@@ -129,7 +130,7 @@
     "title": "Rooted in Jaipur.",
     "titleEm": "Pure at heart.",
     "hindi": "प्रकृति की शुद्धता आपके परिवार के लिए",
-    "one": "{store} Natural Foods was started with a simple belief: the food your family eats every day should be exactly what it says on the pack. Our spices are carefully sourced, naturally processed and packed to preserve their purity, flavour and goodness.",
+    "one": "{store} was started with a simple belief: the food your family eats every day should be exactly what it says on the pack. Our spices are carefully sourced, naturally processed and packed to preserve their purity, flavour and goodness.",
     "two": "From everyday masalas to premium dry fruits, every product is FSSAI licensed, free from added colours and preservatives, and packed with care in Jaipur, Rajasthan.",
     "stats": {
       "one": {
@@ -144,9 +145,7 @@
         "value": "0",
         "label": "Added preservatives"
       }
-    },
-    "by": "Marketing & Manufacturing by",
-    "maker": "Kaneriya And Sons"
+    }
   },
   "steps": {
     "eyebrow": "How to Order",
@@ -233,7 +232,7 @@
     },
     "three": {
       "q": "Are you FSSAI certified?",
-      "a": "Yes. {store} Natural Foods is FSSAI licensed — Licence No. 22226083000608."
+      "a": "Yes. {store} is FSSAI licensed — Licence No. 22226083000608."
     },
     "four": {
       "q": "Do you deliver to my area?",
