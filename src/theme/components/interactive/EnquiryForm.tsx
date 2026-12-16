@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Choices, Form, Link, PhoneField, TextField, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Choices, Form, Link, PhoneField, TextField, useStorefront } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/contact.module.css'
 
 type Topic = 'order' | 'bulk' | 'product' | 'help' | 'partner' | 'feedback'

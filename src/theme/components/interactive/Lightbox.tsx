@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { Image, useStorefront, type Photo } from '@dripfunnel/storefront-core/theme'
+import { Image, useStorefront, type Photo } from '@shopevy/storefront-core/theme'
 import { cx } from '../cx'
 import { Icon } from '../Icons'
 import styles from '../../styles/lightbox.module.css'

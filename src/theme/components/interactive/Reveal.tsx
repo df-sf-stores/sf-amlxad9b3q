@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, type ReactNode } from 'react'
-import { useInView } from '@dripfunnel/storefront-core/theme'
+import { useInView } from '@shopevy/storefront-core/theme'
 import { cx } from '../cx'
 import ui from '../../styles/ui.module.css'
 

@@ -1,4 +1,4 @@
-import { Breadcrumbs, LegalNotices, Link, Price, RichText, useProduct, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Breadcrumbs, LegalNotices, Link, Price, RichText, useProduct, useStorefront } from '@shopevy/storefront-core/theme'
 import { cx } from '../components/cx'
 import { Icon } from '../components/Icons'
 import { BuyButtons } from '../components/interactive/BuyButtons'

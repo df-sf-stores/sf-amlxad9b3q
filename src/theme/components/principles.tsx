@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 
 export type Principle = { key: string; title: string; body: string; icon: ReactNode }
 

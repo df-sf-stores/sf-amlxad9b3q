@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
-import { Link, navigate, SearchField, StoreLogo, useCart, useLocation, useScrollProgress, useStorefront, useWishlist, type MenuItem } from '@dripfunnel/storefront-core/theme'
+import { Link, navigate, SearchField, StoreLogo, useCart, useLocation, useScrollProgress, useStorefront, useWishlist, type MenuItem } from '@shopevy/storefront-core/theme'
 import { cx } from '../cx'
 import { Icon } from '../Icons'
 import styles from '../../styles/layout.module.css'

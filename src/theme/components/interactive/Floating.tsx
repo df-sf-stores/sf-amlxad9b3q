@@ -1,6 +1,6 @@
 'use client'
 
-import { Link, useScrollProgress, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useScrollProgress, useStorefront } from '@shopevy/storefront-core/theme'
 import { cx } from '../cx'
 import { Icon, WhatsAppIcon } from '../Icons'
 import styles from '../../styles/layout.module.css'

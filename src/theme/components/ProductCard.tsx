@@ -1,4 +1,4 @@
-import { Image, Link, Price, useStorefront, type Badge, type ProductCard as Card } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, Price, useStorefront, type Badge, type ProductCard as Card } from '@shopevy/storefront-core/theme'
 import { cx } from './cx'
 import { Icon } from './Icons'
 import { QuickView } from './interactive/Lightbox'

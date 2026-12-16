@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Checkbox, Link, PriceRange, Select, useLoadOnScroll, useStorefront, type CollectionCard, type Listing, type SortKey } from '@dripfunnel/storefront-core/theme'
+import { Checkbox, Link, PriceRange, Select, useLoadOnScroll, useStorefront, type CollectionCard, type Listing, type SortKey } from '@shopevy/storefront-core/theme'
 import { cx } from '../cx'
 import styles from '../../styles/shop.module.css'
 

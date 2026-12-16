@@ -1,4 +1,4 @@
-import { Image, Link, MerchantImage, Price, StoreLogo, useCollections, useListing, useProductCards, useProducts, useStorefront, type CollectionCard, type ProductCard as Card } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, MerchantImage, Price, StoreLogo, useCollections, useListing, useProductCards, useProducts, useStorefront, type CollectionCard, type ProductCard as Card } from '@shopevy/storefront-core/theme'
 import { cx } from '../components/cx'
 import { Icon, WhatsAppIcon, type IconName } from '../components/Icons'
 import { BannerSlider } from '../components/interactive/BannerSlider'

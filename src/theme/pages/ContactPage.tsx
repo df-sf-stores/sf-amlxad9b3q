@@ -1,4 +1,4 @@
-import { Link, ThemeImage, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, ThemeImage, useStorefront } from '@shopevy/storefront-core/theme'
 import { addressLine, dialable, Layout } from '../components/Layout'
 import { Icon, WhatsAppIcon } from '../components/Icons'
 import { EnquiryForm } from '../components/interactive/EnquiryForm'

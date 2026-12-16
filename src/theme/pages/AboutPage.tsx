@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Link, ThemeImage, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, ThemeImage, useStorefront } from '@shopevy/storefront-core/theme'
 import { dialable, Layout } from '../components/Layout'
 import { Icon, WhatsAppIcon } from '../components/Icons'
 import { Ornament } from '../components/Ornament'
